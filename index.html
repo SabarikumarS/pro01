@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auth Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Auth Demo</h1>
+
+        <!-- Register Form -->
+        <div class="form-box" id="registerForm">
+            <h2>Register</h2>
+            <input id="regName" type="text" placeholder="Full Name">
+            <input id="regEmail" type="email" placeholder="Email">
+            <input id="regPass" type="password" placeholder="Password">
+            <button onclick="register()">Register</button>
+        </div>
+
+        <!-- Login Form (hidden at start) -->
+        <div class="form-box" id="loginForm" style="display: none;">
+            <h2>Login</h2>
+            <input id="logEmail" type="email" placeholder="Email">
+            <input id="logPass" type="password" placeholder="Password">
+            <button onclick="login()">Login</button>
+        </div>
+
+        <p id="message" class="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
